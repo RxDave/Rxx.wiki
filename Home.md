@@ -1,4 +1,3 @@
-[Release Notes](Release Notes) | [Features](Features)
 # Getting Started
 ## Download
 Rxx is delivered as a set of NuGet Packages. Simply reference the packages of your choice (see [Features](Features) for details).

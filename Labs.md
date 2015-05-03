@@ -19,6 +19,7 @@ Download the latest version of [Rxx Labs](https://rxx.codeplex.com/releases). Th
 
 # How to Create Labs
 1. Download the latest Rxx source code.
+1. Open the Rxx solution in Visual Studio.
 1. Right-mouse click: 
    1. the _Reactive_ folder, if you want to experiment with `IObservable<T>`.
    1. the _Interactive_ folder, if you want to experiment with `IEnumerable<T>`.

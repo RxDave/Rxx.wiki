@@ -12,21 +12,22 @@ Rxx labs illustrate some of the various uses of Rxx, in some cases allowing you 
 Download the latest version of [Rxx Labs](https://rxx.codeplex.com/releases). There are no runtime requirements other than the .NET Framework 4.5.1.
 
 ###### To run the labs application
-1. Right-mouse click the _RxxLabs.exe_ program and select *Run as Administrator* to begin.
+1. Right-mouse click the _RxxLabs.exe_ program and select **Run as Administrator** to begin.
    1. The _Reactive WebClient_ and _WCF_ labs will not function properly unless you run the program with admin privileges.
 1. Choose a lab from the drop-down list at the top of the application.
 1. Follow the on-screen instructions.
+
 # How to Create Labs
 1. Download the latest Rxx source code.
 1. Right-mouse click: 
    1. the _Reactive_ folder, if you want to experiment with `IObservable<T>`.
    1. the _Interactive_ folder, if you want to experiment with `IEnumerable<T>`.
-1. Select *Add* > *New Item...*. The *Add New Item* dialog opens.
-1. Expand the *Visual C#* node and select *Labs*.
-   1. [Labs Framework](https://labs.codeplex.com) must be installed. You may need to restart Visual Studio after installing if you don't see the *Labs* node.
-1. In the right pane, select *Console Lab* and click *Add*.
+1. Select **Add** > **New Item...**. The **Add New Item** dialog opens.
+1. Expand the **Visual C#** node and select **Labs**.
+   1. [Labs Framework](https://labs.codeplex.com) must be installed. You may need to restart Visual Studio after installing if you don't see the **Labs** node.
+1. In the right pane, select **Console Lab** and click **Add**.
 1. Begin coding your lab in the `Main` method.  You can use the following examples for guidance.
-1. You may also choose to add a *WPF Lab* instead of a *Console Lab*.  See the Labs Framework documentation for details.
+1. You may also choose to add a **WPF Lab** instead of a **Console Lab**.  See the Labs Framework documentation for details.
 
 # Reactive Lab Example
     using System;

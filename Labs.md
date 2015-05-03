@@ -4,8 +4,8 @@ Rxx labs are built on an open source project called [Labs Framework](https://lab
 **Note:** Labs Framework must be installed; otherwise, the Rxx.Labs project cannot be loaded. You can safely remove this project from the solution if you don't want to install it.
 
 Rxx labs illustrate some of the various uses of Rxx, in some cases allowing you to provide input and to control their behavior. Features are accessible in one of the following categories: 
-* **Reactive**: Provides LINQ extension methods for `IObservable<T>`; a.k.a., Rx
-* **Interactive**: Provides LINQ extension methods for `IEnumerable<T>`; a.k.a., Ix
+* **Reactive**: Provides LINQ extension methods for `IObservable<T>`.
+* **Interactive**: Provides LINQ extension methods for `IEnumerable<T>`.
 * [Parsers](Parsers): Provides LINQ extension methods for parsing sequences. Includes _Reactive_ and _Interactive_ subcategories.
 
 # How to use the Rxx labs

@@ -1,10 +1,9 @@
-# Getting Started
-## Download
+# Download
 Rxx is delivered as a set of NuGet Packages. Simply reference the packages of your choice (see [Features](Features) for details).
 
 The NuGet packages contain the Rxx class libraries (.dll) and documentation files.
 
-## Next Steps
+# Next Steps
 Download the [Rxx Labs](Labs) for usage examples.
 
 ###### Want to experiment in a lab environment?
